@@ -88,7 +88,7 @@ MENU AUTOBOOT Alpine will be booted automatically in # seconds.
 To
 MENU AUTOBOOT Forsaken Linux Lite will be booted automatically in # seconds.
 On APPEND root Remove quiet
-After Done Exit Nano WIth CTRL X Y Enter
+After Done Exit Nano With CTRL X Y Enter
 
 If you are running a standard disk install, you are done.However, 
 if you are running a diskless mode system (running completely from RAM), you must save the changes to your local backup file so they survive a reboot
