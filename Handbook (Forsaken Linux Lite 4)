@@ -34,7 +34,7 @@ Usually Standard is the Best Choice
 
 NAME="Alpine Linux"
 ID=alpine
-VERSION_ID="3.25"
+VERSION_ID="3.25.0"
 PRETTY_NAME="Alpine Linux v3.25"
 HOME_URL="https://alpinelinux.org"
 BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
