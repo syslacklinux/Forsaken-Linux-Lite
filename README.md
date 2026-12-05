@@ -46,5 +46,7 @@ Single-board computers
 Servers
 Unsupported architectures
 
+Also Forsaken Linux Lite ELKS Base because there is 16-bit Version
+
 Regular Version
 https://github.com/syslacklinux/Forsaken-Linux
