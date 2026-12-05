@@ -106,6 +106,8 @@ GRUB_DISABLE_RECOVERY=false
 Then Remove quiet on GRUB_CMDLINE_LINUX_DEFAULT
 Then add GRUB_DISTRIBUTOR="Forsaken Linux Lite"
 Then after this done ctrl x y enter then grub-mkconfig -o /boot/grub/grub.cfg
+The run nano /etc/grub.d/10_linux then find DISTRIBUTOR Then Change OS="$( . /etc/os-release; echo "$PRETTY_NAME")" To OS="Forsaken Linux Lite" Then ctrl x y enter then grub-mkconfig -o /boot/grub/grub.cfg
+Then nano /boot/grub/grub.cfg then change Alpine Linux v3.25, with Linux lts To Forsaken Linux Lite 4 (midori), with Linux lts Then Ctrl X Y Enter then grub-mkconfig -o /boot/grub/grub.cfg
 If you are on a diskless (RAM) installation, make sure to commit the changes to your local backup
 lbu commit -d
 
