@@ -1,4 +1,4 @@
-1 Download the iso https://alpinelinux.org/downloads/ Select Any Variants you like
+1 Download the iso https://dl-cdn.alpinelinux.org/v3.25/releases/ Select Architecture then Select Any Variants you like
   Standard
   Forsaken Linux Lite as it was intended. Just enough to get you started. Network connection is required
 
@@ -34,8 +34,8 @@ Usually Standard is the Best Choice
 
 NAME="Alpine Linux"
 ID=alpine
-VERSION_ID="3.24.2"
-PRETTY_NAME="Alpine Linux v3.24"
+VERSION_ID="3.25"
+PRETTY_NAME="Alpine Linux v3.25"
 HOME_URL="https://alpinelinux.org"
 BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
 
@@ -43,8 +43,8 @@ To
 
 NAME="Forsaken Linux Lite"
 ID=forsaken
-VERSION_ID="3 (at the speed of light)
-PRETTY_NAME="Forsaken Linux Lite 3 (at the speed of light)"
+VERSION_ID="4 (midori)
+PRETTY_NAME="Forsaken Linux Lite 4 (midori)"
 HOME_URL="https://github.com/syslacklinux/Forsaken-Linux-Lite"
 BUG_REPORT_URL="https://github.com/syslacklinux/Forsaken-Linux/issues"
 
@@ -58,8 +58,7 @@ Welcome to Alpine Linux 3.24
 Kernel \r on \m (\l)
 
 To
-!etc/os-release
-!etc/issue
+
 Welcome to \s \r \m (\l)
 
 After Done CTRL X Y Enter
