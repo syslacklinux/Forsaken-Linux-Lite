@@ -46,8 +46,6 @@ Single-board computers
 Servers
 Unsupported architectures
 
-Try Forsaken Linux Lite Without installing is on https://github.com/syslacklinux/Try-Forsaken-Linux-Lite-On-Virtualbox
-
 Also Forsaken Linux Lite ELKS Base because there is 16-bit Version
 
 Regular Version
